@@ -30,7 +30,7 @@ tempfile = "3.1.0"
 thiserror = "1.0.30"
 
 [target.'cfg(windows)'.dependencies]
-rand = { version = "0.8.4", features = [
+rand = { version = "0.8.6", features = [
   "getrandom",
   "small_rng",
 ], default-features = false }
